@@ -1,0 +1,16 @@
+[package]
+name = "softsw"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "softsw"
+test = false
+bench = false
+
+[dependencies]
+embedded-alloc = "0.7.0"
+fdt = "0.1.5"
+pci_types = "0.10.1"
+riscv = { version = "0.16.0", features = ["critical-section-single-hart", "s-mode"] }
+riscv-rt = { version = "0.17.1", features = ["s-mode"] }
